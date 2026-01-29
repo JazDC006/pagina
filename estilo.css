@@ -1,0 +1,51 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow-x: hidden;
+
+}
+
+h1 {
+    color: #a1005d;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    background: #ff69b4;
+    padding: 10px 20px;
+    border-radius: 20px;
+}
+
+#video-fondo {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    z-index: -2;
+
+}
+
+.contenido {
+    position: relative;
+    z-index: 1;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+
+}
+
+.inicio {
+    background-image: url("inicio.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+}
